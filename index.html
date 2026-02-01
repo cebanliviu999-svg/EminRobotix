@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emin Robotix | Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0a0a0a; color: white; font-family: 'Inter', sans-serif; }
+        .cyber-card {
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            position: relative;
+        }
+        .glow-border {
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <nav class="flex justify-between items-center p-6 max-w-7xl mx-auto">
+        <div class="text-2xl font-bold tracking-tighter">EMIN <span class="text-gray-500 text-sm block">robotix</span></div>
+        <ul class="flex gap-8 text-sm uppercase tracking-widest text-gray-300">
+            <li class="hover:text-white cursor-pointer">Home</li>
+            <li class="hover:text-white cursor-pointer">Team</li>
+            <li class="hover:text-white cursor-pointer">Robot</li>
+            <li class="hover:text-white cursor-pointer">Sponsors</li>
+            <li class="hover:text-white cursor-pointer">Contact</li>
+        </ul>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-6 mt-12">
+        <div class="cyber-card p-1 border-gray-700 glow-border">
+            <div class="relative overflow-hidden rounded-xl h-[500px] flex items-center justify-center bg-black">
+                <img src="robot-action.jpg" alt="Robot" class="opacity-50 object-cover w-full h-full absolute">
+                <div class="relative z-10 text-center">
+                    <h1 class="text-5xl font-extrabold mb-4 uppercase italic">Building the future,<br>one robot at a time</h1>
+                    <button class="border border-white px-6 py-2 hover:bg-white hover:text-black transition">MEET THE TEAM</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+            <div class="cyber-card p-6 col-span-2 h-64 flex items-center justify-center">
+                <p class="text-gray-500">[ Imagine Robot - Detalii Tehnice ]</p>
+            </div>
+            <div class="cyber-card p-6 h-64 border-blue-500/30">
+                <h3 class="text-xl font-bold mb-2">ROBOT 2.0</h3>
+                <p class="text-gray-400 text-sm">Sistem de colectare optimizat și propulsie X-Drive.</p>
+                <button class="mt-4 text-xs underline">SPECIFICAȚII</button>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
